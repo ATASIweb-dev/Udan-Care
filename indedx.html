@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Udaan Care Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Udaan Care Foundation home">
+      <div class="brand-logo">
+        <span>U</span>
+      </div>
+      <div class="brand-text">
+        <strong>Udaan Care</strong>
+        <span>Foundation</span>
+      </div>
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#programs">Programs</a>
+      <a href="#stories">Stories</a>
+      <a href="#donate">Donate</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="toggle-icon">D</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="NGO hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Community-led learning, care and hope</p>
+        <h1>Every child deserves a safe place to learn and dream.</h1>
+        <p class="hero-copy">Join a youth-powered nonprofit helping children access education, meals, mentoring and everyday support.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#donate">Start Helping</a>
+          <a class="ghost-btn" href="#about">Explore Work</a>
+        </div>
+      </div>
+      <div class="hero-badge" aria-label="Impact highlight">
+        <strong>2,400+</strong>
+        <span>learning kits distributed</span>
+      </div>
+    </section>
+
+    <section class="impact-strip" aria-label="Foundation impact">
+      <div>
+        <strong>120+</strong>
+        <span>active volunteers</span>
+      </div>
+      <div>
+        <strong>18</strong>
+        <span>community learning drives</span>
+      </div>
+      <div>
+        <strong>4.8k</strong>
+        <span>children reached</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-copy">
+        <p class="section-kicker">About Us</p>
+        <h2>Built for students, volunteers and donors who want visible impact.</h2>
+        <p>Udaan Care Foundation is a sample NGO website concept focused on education, nutrition and mentorship. The layout is original, the text is rewritten, and the design is polished for an internship or portfolio project.</p>
+      </div>
+      <div class="feature-list">
+        <article>
+          <h3>Education Support</h3>
+          <p>Weekend classes, stationery kits and reading circles for children who need consistent support.</p>
+        </article>
+        <article>
+          <h3>Skill Volunteering</h3>
+          <p>Students and professionals can contribute teaching, design, outreach, operations or fundraising skills.</p>
+        </article>
+        <article>
+          <h3>Community Care</h3>
+          <p>Food drives, hygiene support and local partnerships help families beyond the classroom.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section programs" id="programs">
+      <p class="section-kicker">Programs</p>
+      <h2>Simple programs that make support practical.</h2>
+      <div class="program-grid">
+        <article class="program-card">
+          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=900&q=80" alt="Children studying together">
+          <div>
+            <h3>After-school Learning</h3>
+            <p>Small group sessions for reading, math, confidence and creative expression.</p>
+          </div>
+        </article>
+        <article class="program-card">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80" alt="Volunteers working with children">
+          <div>
+            <h3>Volunteer Circles</h3>
+            <p>Flexible weekend teams for teaching, outreach, content, operations and events.</p>
+          </div>
+        </article>
+        <article class="program-card">
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80" alt="Hands joined in support">
+          <div>
+            <h3>Care Kits</h3>
+            <p>Monthly drives for notebooks, hygiene supplies, meals and basic school resources.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stories" id="stories">
+      <div>
+        <p class="section-kicker">Stories</p>
+        <h2>Stories from classrooms, communities and local partners.</h2>
+      </div>
+      <a class="secondary-btn" href="#donate">Support the Mission</a>
+    </section>
+
+    <section class="section donate" id="donate">
+      <div>
+        <p class="section-kicker">Donate</p>
+        <h2>Choose how you want to support the mission.</h2>
+        <p>Use this area for a QR code, payment gateway, bank details, WhatsApp link or a volunteer contact form.</p>
+      </div>
+      <form class="donation-form">
+        <label>
+          Your Name
+          <input type="text" placeholder="Enter your name" />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" />
+        </label>
+        <label>
+          How can you help?
+          <select>
+            <option>Donate money</option>
+            <option>Volunteer time</option>
+            <option>Share skills</option>
+          </select>
+        </label>
+        <button class="primary-btn" type="submit">Send Interest</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Udaan Care Foundation concept website for internship practice.</span>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
